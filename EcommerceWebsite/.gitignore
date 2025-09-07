@@ -1,0 +1,120 @@
+# ===== OS cruft =====
+.DS_Store
+Thumbs.db
+
+# ===== Java builds/artifacts =====
+/target/
+/build/
+/out/
+/dist/
+/bin/
+
+/*.jar
+/*.war
+/*.ear
+
+# ===== Maven =====
+.mvn/wrapper/maven-wrapper.jar # (track if you prefer; remove this line to commit it)
+.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/*/MavenWrapperDownloader.java
+.mvn/wrapper/*/MavenWrapperDownloader.class
+# Keep the wrapper scripts
+!mvnw
+!mvnw.cmd
+!.mvn/
+
+# ===== Gradle =====
+.gradle/
+/build/
+!gradlew
+!gradlew.bat
+!gradle/
+!gradle/wrapper/gradle-wrapper.jar  # keep wrapper
+
+# ===== IDEs =====
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/     # (only if this is a workspace root)
+.wtpmodules
+.factorypath
+
+# VS Code (optional)
+.vscode/
+
+# ===== App servers (Tomcat/Jetty/Payara etc.) =====
+# Tomcat runtime directories (if present inside project)
+tomcat/logs/
+tomcat/temp/
+tomcat/work/
+tomcat/webapps/
+logs/
+*.log
+catalina.out
+
+# Jetty
+jetty/work/
+jetty/logs/
+
+# ===== Temporary / runtime files =====
+tmp/
+temp/
+*.tmp
+
+# ===== Config & secrets =====
+# Put sample files like *.example in repo and ignore real ones.
+*.env
+.env
+.env.*.local
+*.env.local
+*.secret
+*.keystore
+*.p12
+*.jks
+*.pem
+*.crt
+*.key
+
+# Common Java properties you might want to keep out of VCS
+# (uncomment to ignore if you store DB creds here)
+# application.properties
+# application.yml
+# jdbc.properties
+# db.properties
+# local.properties
+
+# ===== Database dumps / local data =====
+# Ignore random dumps, but keep migration scripts
+*.sql
+!db/migrations//*.sql
+*.dump
+*.sqlite
+*.db
+
+# ===== Uploads & generated assets =====
+uploads/
+static/uploads/
+generated/
+reports/
+
+# ===== Frontend (optional; uncomment if you have a separate UI here) =====
+# node_modules/
+# npm-debug.log*
+# yarn-debug.log*
+# yarn-error.log*
+# pnpm-debug.log*
+# build/
+# .next/
+# out/
+
+# ===== Misc =====
+*.swp
+*.swo
+*.orig
