@@ -405,6 +405,42 @@
         padding: 10px 20px;
     }
 }
+@keyframes fadeSlide {
+    0% {
+        opacity: 0;
+        transform: translateX(20px);   /* slide in from right */
+    }
+    10% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    90% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    100% {
+        opacity: 0;
+        transform: translateX(20px);   /* fade out to right */
+    }
+}
+
+
+/* Remove fixed positioning from .alert */
+.alert {
+    animation: fadeSlide 3s ease forwards;
+}
+
+.custom-alert {
+    position: fixed;
+    top: 20px;
+    right: 20px;   /* ✅ stays at right corner */
+    z-index: 11000;
+    width: auto;
+    max-width: 350px;
+    animation: fadeSlide 10s ease forwards;
+}
+
+
 </style>
 </head>
 <body>
@@ -417,6 +453,19 @@
 ProductDAO dao = new ProductDAO();
 ArrayList<Product> pList = dao.getAllProducts();
 %>
+
+<%
+ String res = request.getParameter("res");
+    if (res != null && res.equals("7")) {
+%>
+    <div class="alert alert-success alert-dismissible fade show custom-alert" role="alert">
+    <strong>✅ Payment Successful! </strong> Thank you for shopping with us.
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+    
+<% } %>
+
+
 
 <!-- Hero Carousel -->
 <div class="container mt-4">
