@@ -77,7 +77,8 @@
             <h4 class="text-white text-center mb-4">Employee Panel</h4>
             <a href="#"><i class="bi bi-speedometer2 me-2"></i> Dashboard</a>
             <a href="#"><i class="bi bi-box-seam me-2"></i> Manage Products</a>
-            <a href="#"><i class="bi bi-bag-check me-2"></i> Orders</a>
+            <a href="/EcommerceWebsite/view/employee/EmployeeOrders.jsp"><i class="bi bi-bag-check me-2"></i> Orders</a>
+            
             <a href="#"><i class="bi bi-person-lines-fill me-2"></i> Customers</a>
             <a href="#"><i class="bi bi-gear me-2"></i> Settings</a>
             <a href="#"><i class="bi bi-box-arrow-right me-2"></i> Logout</a>

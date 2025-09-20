@@ -116,6 +116,41 @@ public class CartDAO {
 			return flag;
 		}
 
+		
+		// Get all cart items for a customer
+	    public ArrayList<Cart> getCartByCustomerId(int customerId) {
+	        ArrayList<Cart> cartList = new ArrayList<>();
+	        try {
+	            Connection conn = DBConnection.getConnection();
+	            if (conn == null) {
+	                System.out.println("DB Error");
+	                return cartList;
+	            }
+
+	            String selectQuery = "SELECT * FROM cart WHERE customerId = ?";
+	            PreparedStatement pst = conn.prepareStatement(selectQuery);
+	            pst.setInt(1, customerId);
+
+	            ResultSet rs = pst.executeQuery();
+
+	            while (rs.next()) {
+	                Cart cart = new Cart();
+	                cart.setCartId(rs.getInt("cartId"));
+	                cart.setProductcode(rs.getInt("productCode"));
+	                cart.setSelectedDate(rs.getString("selectedDate"));
+	                cart.setCustomerId(rs.getInt("customerId"));
+
+	                cartList.add(cart);
+	            }
+
+	            pst.close();
+	            conn.close();
+	        } catch (Exception e) {
+	            System.out.println("Error: " + e);
+	        }
+
+	        return cartList;
+	    }
 	
 
 }

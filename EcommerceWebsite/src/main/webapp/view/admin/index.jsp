@@ -143,7 +143,7 @@
         </div>
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <img src="/uploads/cloth.avif" class="d-block w-100" alt="Fashion Sale">
+                <img src="../images/baby1.png" class="d-block w-100" alt="Fashion Sale">
                 <div class="carousel-caption d-none d-md-block">
                     <h5>Latest Home Decors</h5>
                     <p>Grab your favorites with up to 30% off!</p>
